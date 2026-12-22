@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/<dein-github-user>/flores-shop:${IMAGE_TAG}
+    image: ghcr.io/niteski/flores-shop:${IMAGE_TAG}
     restart: unless-stopped
     ports:
       - "8080:8080"
